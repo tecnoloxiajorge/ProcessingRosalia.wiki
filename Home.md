@@ -3,5 +3,5 @@
 [Página web de Processing](https://processing.org/)
 
 Trabajos con Processing para educación secundaria:
-* [Círculo rebotando](https://github.com/tecnoloxiajorge/ProcessingRosalia/tree/master/circulo2018)
+* [Círculo rebotando](https://github.com/tecnoloxiajorge/ProcessingRosalia/wiki/C%C3%ADrculos-rebotando)
 * ...
